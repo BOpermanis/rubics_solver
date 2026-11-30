@@ -10,7 +10,7 @@ import math
 from tqdm import tqdm
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from cube_model.naive_model import CubeState, apply_twist_action, TwistAction, random_cube_state, is_solved, pretty_render, random_cube_state_shuffled, render_cube_arr
+from cube_model.model_2x2 import CubeState, apply_twist_action, TwistAction, random_cube_state, is_solved, pretty_render, random_cube_state_shuffled, render_cube_arr
 
 num_possible_combs = 3 ** 6 * math.factorial(7)
 

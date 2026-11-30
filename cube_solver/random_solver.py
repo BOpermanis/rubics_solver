@@ -5,7 +5,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from cube_model.naive_model import CubeState, apply_twist_action, TwistAction, random_cube_state, is_solved
+from cube_model.model_2x2 import CubeState, apply_twist_action, TwistAction, random_cube_state, is_solved
 
 seed = 42
 cube = random_cube_state(seed)

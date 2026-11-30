@@ -8,7 +8,7 @@ import os
 REPO_ROOT = str(Path(__file__).resolve().parent.parent)
 sys.path.insert(0, REPO_ROOT)
 
-from cube_model.naive_model import CubeState, apply_twist_action, TwistAction, pretty_render, random_cube_state_shuffled
+from cube_model.model_2x2 import CubeState, apply_twist_action, TwistAction, pretty_render, random_cube_state_shuffled
 
 DATA_DIR = Path(REPO_ROOT) / "data"
 

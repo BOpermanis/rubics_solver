@@ -10,7 +10,7 @@ import math
 from tqdm import tqdm
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from cube_model.naive_model import random_cube_state_shuffled
+from cube_model.model_2x2 import random_cube_state_shuffled
 from cube_solver.bidirectional_brute_force import find as bidirectional_brute_force
 
 import multiprocessing as mp
